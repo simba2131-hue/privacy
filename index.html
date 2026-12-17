@@ -24,7 +24,7 @@
 <!-- ===================== 한국어 ===================== -->
 <section id="ko" lang="ko">
 <h1>벨모라스 개인정보처리방침</h1>
-<p class="meta">시행일: 2026-12-17 · 운영자: 하자마스터 · 버전 3</p>
+<p class="meta">시행일: 2026-12-17 · 운영자: 하자마스터 · 버전 4</p>
 
 <p>하자마스터(이하 "개발자")는 「개인정보 보호법」 제30조에 따라 모바일 게임 「벨모라스」(이하 "게임") 이용자의 개인정보를 보호하고 관련 문의를 신속하게 처리하기 위해 다음과 같이 개인정보처리방침을 공개합니다.</p>
 
@@ -33,7 +33,7 @@
   <li>게임은 회원가입·로그인 없이 혼자 즐기는 싱글 플레이 게임입니다. 개발자는 별도 서버를 운영하지 않습니다.</li>
   <li>캐릭터 이름, 게임 안 아이디, 진행 상황 등 게임 데이터는 이용자의 기기에만 암호화·서명되어 저장되며 개발자에게 전송되지 않습니다.</li>
   <li>유료 상품(1대륙 해제 등) 결제는 Google Play 결제 시스템이 처리합니다. 게임은 결제를 위해 Unity Technologies의 인앱 결제 부품(Unity IAP)을 사용합니다. 개발자는 카드번호 등 결제수단 정보를 받지 않습니다.</li>
-  <li>광고, 광고 식별자, 쿠키, 이용자 행동 분석 도구, 오류 보고 수집, 추적은 사용하지 않습니다.</li>
+  <li>광고, 광고 식별자, 쿠키, 광고 목적의 추적은 사용하지 않습니다. 개발자는 행동 분석 도구나 오류 보고 도구를 따로 넣지 않았습니다. 다만 결제 부품(Unity IAP)은 이용자가 구매를 시작할 때 결제 처리와 그 부품의 분석(품질·성능 확인)을 위한 정보를 Unity로 보냅니다(2항, 4항).</li>
   <li>개발자가 직접 받는 개인정보는 이용자가 보내는 고객문의 이메일뿐입니다.</li>
 </ul>
 
@@ -41,7 +41,7 @@
 <table>
   <tr><th>구분</th><th>항목</th><th>목적</th><th>보유기간</th></tr>
   <tr><td>고객문의(이메일)</td><td>이메일 주소, 문의 내용, 이용자가 직접 첨부한 자료(스크린샷 등), 결제·환불 확인 시 스토어 주문번호</td><td>문의 답변, 결제·환불 문제 확인</td><td>문의 처리 완료 후 3년(「전자상거래 등에서의 소비자보호에 관한 법률」상 소비자 불만·분쟁처리 기록 보관 기간) 후 파기</td></tr>
-  <tr><td>인앱 결제(자동, 결제 시에만)</td><td>상품 ID, 구매 영수증·주문 정보, 앱·기기 기술 정보(앱 버전, OS 버전, 기기 모델 등)</td><td>결제 처리, 구매 확인과 구매 복원</td><td>Google·Unity 각 회사의 정책에 따름. 기기 안 구매 확인 정보는 앱 삭제 시 함께 삭제</td></tr>
+  <tr><td>인앱 결제(자동, 구매를 시작할 때. 취소·실패한 경우 포함)</td><td>상품 ID, 구매 영수증·주문 정보와 구매 진행 결과, 앱 설치 식별자 등 기기·이용자 식별자, 앱·기기 기술 정보(앱 버전, OS 버전, 기기 모델, 언어, 저장 공간, 설치 시각 등), 결제 부품의 오류·진단·성능 정보, 접속 정보로 추정한 대략적인 위치(일시적으로만 처리)</td><td>결제 처리, 구매 확인과 구매 복원, 결제 부품의 분석(품질·성능 확인)</td><td>Google·Unity 각 회사의 정책에 따름. 기기 안 구매 확인 정보는 앱 삭제 시 함께 삭제</td></tr>
 </table>
 <p>주민등록번호, 계좌번호 등은 요청하지 않으며, 이용자가 보내더라도 즉시 삭제합니다. 게임 안에는 이용자 간 채팅 기능이 없습니다.</p>
 
@@ -51,8 +51,8 @@
 <h2>4. 결제 처리</h2>
 <ul>
   <li>인앱 결제는 Google Play 결제 시스템이 처리하며, Google의 개인정보처리방침(policies.google.com/privacy)을 따릅니다.</li>
-  <li>게임 안 결제 기능은 Unity Technologies의 Unity IAP로 만들어졌습니다. 결제가 이루어질 때 이 부품이 구매 확인을 위해 상품·영수증 정보와 앱·기기 기술 정보를 Unity로 전송할 수 있으며, Unity의 개인정보처리방침(unity.com/legal/game-player-and-app-user-privacy-policy)을 따릅니다.</li>
-  <li>결제를 하지 않으면 결제 관련 정보는 처리되지 않습니다.</li>
+  <li>게임 안 결제 기능은 Unity Technologies의 Unity IAP로 만들어졌습니다. 이용자가 구매 버튼을 누르면(취소하거나 실패한 경우 포함) 이 부품이 결제 처리와 부품 분석을 위해 2항의 인앱 결제 정보를 Unity로 전송하며, Unity의 개인정보처리방침(unity.com/legal/game-player-and-app-user-privacy-policy)을 따릅니다.</li>
+  <li>구매 버튼을 누르지 않으면 이 정보는 Unity로 전송되지 않습니다.</li>
 </ul>
 
 <h2>5. 개인정보의 제3자 제공</h2>
@@ -62,10 +62,10 @@
 <p>개발자는 아래와 같이 개인정보 처리를 위탁하며, 수탁 회사의 서버가 국외에 있어 개인정보가 국외로 이전됩니다. 이는 서비스 제공에 필요한 처리위탁·보관으로서 「개인정보 보호법」 제28조의8 제1항 제3호에 따라 이 방침으로 알립니다.</p>
 <table>
   <tr><th>이전받는 자(연락처)</th><th>업무</th><th>국가</th><th>일시·방법</th><th>항목</th><th>보유기간</th></tr>
-  <tr><td>Unity Technologies (unity.com/legal/privacy-policy)</td><td>인앱 결제 부품(Unity IAP) 운영, 구매 확인</td><td>미국 등</td><td>결제할 때 암호화 통신으로 전송</td><td>2항의 인앱 결제 정보</td><td>Unity 정책에 따름</td></tr>
+  <tr><td>Unity Technologies (unity.com/legal/privacy-policy)</td><td>인앱 결제 부품(Unity IAP) 운영·분석, 구매 확인</td><td>미국 등</td><td>구매를 시작할 때(취소·실패 포함) 암호화 통신으로 전송</td><td>2항의 인앱 결제 정보</td><td>Unity 정책에 따름</td></tr>
   <tr><td>Google LLC — Gmail</td><td>고객문의 이메일 수신·보관</td><td>미국 등</td><td>이용자가 문의 이메일을 보낼 때</td><td>2항의 고객문의 정보</td><td>2항과 같음</td></tr>
 </table>
-<p>거부 방법과 불이익: 결제를 하지 않으면 결제 정보는 이전되지 않으며, 무료 구간 이용에는 제한이 없습니다. 다만 유료 상품을 구매하려면 결제 정보 처리가 필요합니다. 이메일 문의를 하지 않으면 문의 정보는 이전되지 않습니다. Google Play 결제 정보는 이용자가 Google과 맺은 약관에 따라 Google이 직접 처리합니다.</p>
+<p>거부 방법과 불이익: 구매를 시작하지 않으면 결제 정보는 이전되지 않으며, 무료 구간 이용에는 제한이 없습니다. 다만 유료 상품을 구매하려면 결제 정보 처리가 필요합니다. 이메일 문의를 하지 않으면 문의 정보는 이전되지 않습니다. Google Play 결제 정보는 이용자가 Google과 맺은 약관에 따라 Google이 직접 처리합니다.</p>
 
 <h2>7. 개인정보의 파기</h2>
 <p>보유기간이 끝나거나 목적이 달성되면 지체 없이 파기합니다. 전자 파일은 복구할 수 없는 방법으로 삭제합니다.</p>
@@ -108,7 +108,7 @@
 <!-- ===================== English ===================== -->
 <section id="en" lang="en">
 <h1>VELMORAS Privacy Policy</h1>
-<p class="meta">Effective date: 2026-12-17 · Operator: HAJAMASTER (하자마스터), Republic of Korea · Version 3</p>
+<p class="meta">Effective date: 2026-12-17 · Operator: HAJAMASTER (하자마스터), Republic of Korea · Version 4</p>
 
 <p>This policy explains how HAJAMASTER ("we", "us") handles personal information in the mobile game VELMORAS (the "Game"). It applies to players worldwide, including in the European Union, the United Kingdom, the United States, Japan and Taiwan.</p>
 
@@ -117,7 +117,7 @@
   <li>The Game is a single-player game with no sign-up or login. We do not run our own servers or our own accounts.</li>
   <li>Your game data (character name, in-game ID, progress) is stored only on your device, encrypted and signed. It is never sent to us.</li>
   <li>In-app purchases (such as unlocking Continent 1) are processed by Google Play Billing. The Game uses Unity Technologies' in-app purchasing component (Unity IAP) to do this. We never receive your payment card details.</li>
-  <li>The Game uses no advertising, no advertising IDs, no cookies, no behavioural analytics, no crash reporting and no tracking. We do not sell or share your personal information.</li>
+  <li>The Game uses no advertising, no advertising IDs, no cookies and no tracking for advertising. We have not added any behavioural analytics or crash reporting tool of our own. However, when you start a purchase, the purchasing component (Unity IAP) sends information to Unity to process the purchase and for analytics of the component itself (quality and performance); see sections 3 and 5. We do not sell or share your personal information.</li>
   <li>The only personal information we receive directly is the support email you choose to send us.</li>
 </ul>
 
@@ -128,7 +128,7 @@
 <table>
   <tr><th>Data</th><th>Purpose</th><th>Legal basis (EU/UK GDPR)</th><th>Retention</th></tr>
   <tr><td>Support email: your email address, message, attachments you send, store order number</td><td>Answer your request, verify purchases and refunds</td><td>Contract (Art. 6(1)(b)), legitimate interest (Art. 6(1)(f)), legal obligation (Art. 6(1)(c))</td><td>3 years after the request is resolved (Korean e-commerce law), then deleted</td></tr>
-  <tr><td>In-app purchase (only when you buy): product ID, purchase receipt/order data, technical app and device information (app version, OS version, device model)</td><td>Process payments, verify and restore purchases</td><td>Performance of a contract (Art. 6(1)(b))</td><td>Under Google's and Unity's policies; on-device purchase records are deleted when you uninstall</td></tr>
+  <tr><td>In-app purchase (when you start a purchase, including one that is cancelled or fails): product ID, purchase receipt/order data and the result of the purchase, user and device identifiers such as an app installation ID, technical app and device information (app version, OS version, device model, language, storage, install time), crash, diagnostic and performance data of the purchasing component, approximate location derived from the connection (processed only momentarily)</td><td>Process payments, verify and restore purchases, analytics of the purchasing component (quality and performance)</td><td>Performance of a contract (Art. 6(1)(b)); legitimate interest (Art. 6(1)(f)) for the analytics</td><td>Under Google's and Unity's policies; on-device purchase records are deleted when you uninstall</td></tr>
 </table>
 <p>We do not make decisions about you based solely on automated processing, and we do not profile you. The Game has no chat between players.</p>
 
@@ -138,12 +138,12 @@
 <h2>5. Payments</h2>
 <ul>
   <li>Payments are handled by Google Play under the Google Privacy Policy (policies.google.com/privacy).</li>
-  <li>The in-game store is built with Unity IAP by Unity Technologies. When you make a purchase, this component may send product and receipt information and technical app/device information to Unity to verify the purchase, under Unity's privacy policy (unity.com/legal/game-player-and-app-user-privacy-policy).</li>
-  <li>If you do not make a purchase, no payment-related information is processed.</li>
+  <li>The in-game store is built with Unity IAP by Unity Technologies. When you press the buy button (even if the purchase is then cancelled or fails), this component sends the in-app purchase information listed in section 3 to Unity to process the purchase and for analytics of the component, under Unity's privacy policy (unity.com/legal/game-player-and-app-user-privacy-policy).</li>
+  <li>If you do not press the buy button, this information is not sent to Unity.</li>
 </ul>
 
 <h2>6. Service providers and international transfers</h2>
-<p>Purchase verification may be processed by Unity Technologies, and support emails by Gmail (Google LLC), both in the United States. Google LLC participates in the EU-U.S. Data Privacy Framework (and its UK extension); where needed we also rely on the providers' Standard Contractual Clauses. The Republic of Korea is recognised by the European Commission and the UK as providing adequate data protection.</p>
+<p>In-app purchase information is processed by Unity Technologies, and support emails by Gmail (Google LLC), both in the United States. Google LLC participates in the EU-U.S. Data Privacy Framework (and its UK extension); where needed we also rely on the providers' Standard Contractual Clauses. The Republic of Korea is recognised by the European Commission and the UK as providing adequate data protection.</p>
 
 <h2>7. Your rights</h2>
 <p>Depending on where you live, you may have the right to access, correct, delete, restrict or object to the processing of your information, and to receive it in a portable format. To use these rights, email velmoras.support@gmail.com. We respond within 10 days in Korea and in any case within one month (EU/UK) or 45 days (U.S. states). We will not treat you differently for using your rights.</p>
